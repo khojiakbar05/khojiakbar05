@@ -112,6 +112,22 @@ I build modern web applications and explore AI-powered solutions. I'm passionate
 
 ---
 
+
+
+<!-- GitHub Activity -->
+<div align="center">
+
+## 📊 GitHub Activity
+
+<img src="https://streak-stats.demolab.com/?user=khojiakbar05&theme=radical&hide_border=true&background=0D1117" alt="GitHub streak" width="70%" />
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+
+
+
+---
 ## 🚀 Current Focus
 
 - Full-Stack Software Engineering
