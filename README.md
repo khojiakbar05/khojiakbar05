@@ -79,12 +79,4 @@ I build modern web applications and explore AI-powered solutions. I'm passionate
 - Open-Source Contributions
 - System Design & Cloud Deployment
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=khojiakbar05&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khojiakbar05&layout=compact&theme=github_dark)
-
----
-
 ⭐ Always learning, building and contributing!
