@@ -108,7 +108,7 @@ I build modern web applications and explore AI-powered solutions. I'm passionate
 </tr>
 </table>
 
-
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 ---
 
