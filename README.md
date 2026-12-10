@@ -6,67 +6,107 @@ I build modern web applications and explore AI-powered solutions. I'm passionate
 
 ---
 
-## ⚡ Favorite Technologies
 
-### 🎨 Frontend Development
+## Languages and Tools
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://cdn.simpleicons.org/html5/E34F26" width="48" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="48" /></a>
-<a href="https://www.typescriptlang.org/"><img src="https://cdn.simpleicons.org/typescript/3178C6" width="48" /></a>
-<a href="https://react.dev/"><img src="https://cdn.simpleicons.org/react/61DAFB" width="48" /></a>
-<a href="https://nextjs.org/"><img src="https://cdn.simpleicons.org/nextdotjs/FFFFFF" width="48" /></a>
-<a href="https://redux-toolkit.js.org/"><img src="https://cdn.simpleicons.org/redux/764ABC" width="48" /></a>
-<a href="https://tailwindcss.com/"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="48" /></a>
-<a href="https://mui.com/"><img src="https://cdn.simpleicons.org/mui/007FFF" width="48" /></a>
+<sub>Hover over an icon to see its name.</sub>
 
----
+<table>
+<tr>
+<td width="210"><b>🎨 Frontend</b></td>
+<td width="636">
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/html.svg" title="HTML5" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/css.svg" title="CSS3" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/sass.svg" title="Sass" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/bootstrap.svg" title="Bootstrap" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/tailwindcss-dark.svg" title="Tailwind CSS" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/javascript.svg" title="JavaScript" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/typescript.svg" title="TypeScript" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/react-dark.svg" title="React" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/reactnative-dark.svg" title="React Native" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/nextjs-dark.svg" title="Next.js" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/redux.svg" title="Redux Toolkit" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/materialui-dark.svg" title="Material UI" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/styledcomponents.svg" title="Styled Components" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/vite-dark.svg" title="Vite" height="36" />
+</td>
+</tr>
 
+<tr>
+<td><b>⚙️ Backend</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/nodejs-dark.svg" title="Node.js" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/expressjs-dark.svg" title="Express" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/nestjs-dark.svg" title="NestJS" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/graphql-dark.svg" title="GraphQL" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/apollo.svg" title="Apollo GraphQL" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/socketio-dark.svg" title="Socket.io" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/python-dark.svg" title="Python" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/fastapi.svg" title="FastAPI" height="36" />
+</td>
+</tr>
 
+<tr>
+<td><b>🗄️ Databases</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/mongodb.svg" title="MongoDB" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/postgresql-dark.svg" title="PostgreSQL" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/supabase-dark.svg" title="Supabase" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/prisma.svg" title="Prisma" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/redis-dark.svg" title="Redis" height="36" />
+</td>
+</tr>
 
-### ⚙️ Backend Development
+<tr>
+<td><b>☁️ Cloud & DevOps</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/aws-dark.svg" title="AWS" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/s3-dark.svg" title="Amazon S3" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/docker.svg" title="Docker" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pm2-dark.svg" title="PM2" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/linux-dark.svg" title="Linux" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/vercel-dark.svg" title="Vercel" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/githubactions-dark.svg" title="GitHub Actions" height="36" />
+</td>
+</tr>
 
-<a href="https://nodejs.org/"><img src="https://cdn.simpleicons.org/nodedotjs/339933" width="48" /></a>
-<a href="https://expressjs.com/"><img src="https://cdn.simpleicons.org/express/FFFFFF" width="48" /></a>
-<a href="https://nestjs.com/"><img src="https://cdn.simpleicons.org/nestjs/E0234E" width="48" /></a>
-<a href="https://www.python.org/"><img src="https://cdn.simpleicons.org/python/3776AB" width="48" /></a>
-<a href="https://fastapi.tiangolo.com/"><img src="https://cdn.simpleicons.org/fastapi/009688" width="48" /></a>
-<a href="https://www.djangoproject.com/"><img src="https://cdn.simpleicons.org/django/092E20" width="48" /></a>
+<tr>
+<td><b>🧰 Tools & AI Assistants</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/vscode-dark.svg" title="VS Code" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/cursor-dark.svg" title="Cursor" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/githubcopilot-dark.svg" title="GitHub Copilot" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/claude-dark.svg" title="Claude" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/chatgpt-dark.svg" title="ChatGPT / Codex" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/postman.svg" title="Postman" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/git-dark.svg" title="Git" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/github-dark.svg" title="GitHub" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/bash-dark.svg" title="Bash" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/npm-dark.svg" title="npm" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/yarn-dark.svg" title="Yarn" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pnpm-dark.svg" title="pnpm" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/figma-dark.svg" title="Figma" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/vitest-dark.svg" title="Vitest" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/jest.svg" title="Jest" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pytest-dark.svg" title="pytest" height="36" />
+</td>
+</tr>
 
----
-
-
-
-### 🗄️ Databases
-
-<a href="https://www.mongodb.com/"><img src="https://cdn.simpleicons.org/mongodb/47A248" width="48" /></a>
-<a href="https://www.mysql.com/"><img src="https://cdn.simpleicons.org/mysql/4479A1" width="48" /></a>
-<a href="https://www.postgresql.org/"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="48" /></a>
-<a href="https://redis.io/"><img src="https://cdn.simpleicons.org/redis/FF4438" width="48" /></a>
-
----
-
-
-
-### ☁️ DevOps & Tools
-
-<a href="https://git-scm.com/"><img src="https://cdn.simpleicons.org/git/F05032" width="48" /></a>
-<a href="https://github.com/"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="48" /></a>
-<a href="https://www.docker.com/"><img src="https://cdn.simpleicons.org/docker/2496ED" width="48" /></a>
-<a href="https://www.linux.org/"><img src="https://cdn.simpleicons.org/linux/FCC624" width="48" /></a>
-<a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=FF9900" width="48" /></a>
-<a href="https://nginx.org/"><img src="https://cdn.simpleicons.org/nginx/009639" width="48" /></a>
-
----
-
-
-
-### 🤖 AI & Machine Learning
-
-<a href="https://pytorch.org/"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="48" /></a>
-<a href="https://opencv.org/"><img src="https://cdn.simpleicons.org/opencv/5C3EE8" width="48" /></a>
-<a href="https://huggingface.co/"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" /></a>
-<a href="https://openai.com/"><img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=FFFFFF" width="48" /></a>
-<a href="https://qdrant.tech/"><img src="https://cdn.simpleicons.org/qdrant/DC244C" width="48" /></a>
+<tr>
+<td><b>🧠 AI & Machine Learning</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/numpy-dark.svg" title="NumPy" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pandas-dark.svg" title="Pandas" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/matplotlib-dark.svg" title="Matplotlib" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pytorch-dark.svg" title="PyTorch" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/opencv-dark.svg" title="OpenCV" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/huggingface-dark.svg" title="Hugging Face" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/ollama-dark.svg" title="Ollama" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/jupyter-dark.svg" title="Jupyter" height="36" />
+<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/googlecolab-dark.svg" title="Google Colab" height="36" />
+</td>
+</tr>
+</table>
 
 
 
