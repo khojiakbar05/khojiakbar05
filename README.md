@@ -110,8 +110,6 @@ I build modern web applications and explore AI-powered solutions. I'm passionate
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
----
-
 
 
 <!-- GitHub Activity -->
@@ -125,9 +123,6 @@ I build modern web applications and explore AI-powered solutions. I'm passionate
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
-
-
----
 ## 🚀 Current Focus
 
 - Full-Stack Software Engineering
